@@ -1,4 +1,4 @@
-# Hi, I'm Harini Shankar! 👋
+# Hi, I'm Harini S! 👋
 
 ### 🎓 Who Am I?
 I'm an Artificial Intelligence and Data Science undergraduate passionate about building intelligent solutions to real-world problems. I'm an aspiring AI Engineer interested in Machine Learning, Deep Learning, Generative AI, and Computer Vision.
