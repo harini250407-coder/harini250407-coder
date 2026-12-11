@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Harini Shankar! 👋
 
-<!--
-**harini250407-coder/harini250407-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Who Am I?
+I'm an Artificial Intelligence and Data Science undergraduate passionate about building intelligent solutions to real-world problems. I'm an aspiring AI Engineer interested in Machine Learning, Deep Learning, Generative AI, and Computer Vision.
 
-Here are some ideas to get you started:
+### 🚀 What Am I Currently Working On?
+- 🍲 **Cookdin RAG** – Building a document-based AI chatbot using Retrieval-Augmented Generation.
+- 🏥 **MediTrack AI+** – Developing an AI-powered healthcare assistance platform.
+- ♻️ **Smart AI E-Waste Management** – Working on intelligent waste classification using Deep Learning and Computer Vision.
+- 💻 Practicing Data Structures and Algorithms to strengthen problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies I Use
+
+**Programming Languages**
+- Python | Java
+
+**AI & Machine Learning**
+- Machine Learning | Deep Learning | NLP
+- PyTorch | Computer Vision | Generative AI
+- LLMs | RAG | Ollama | ChromaDB
+
+**Web Development & Backend**
+- React | FastAPI | JavaScript
+
+**Databases & Tools**
+- MongoDB | Git | GitHub | VS Code
+
+### 📫 How to Reach Me?
+- **GitHub:** [harini250407-coder](https://github.com/harini250407-coder)
+- **LinkedIn:** [https://www.linkedin.com/in/harini-s-38b69332a/]
+
+### 💡 My Motto
+*Learning continuously, building intelligently, and creating technology that makes a difference.* 🚀
