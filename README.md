@@ -26,7 +26,6 @@ I'm an Artificial Intelligence and Data Science undergraduate passionate about b
 - MongoDB | Git | GitHub | VS Code
 
 ### 📫 How to Reach Me?
-- **GitHub:** [harini250407-coder](https://github.com/harini250407-coder)
 - **LinkedIn:** [https://www.linkedin.com/in/harini-s-38b69332a/]
 
 ### 💡 My Motto
